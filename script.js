@@ -1,6 +1,6 @@
 const botoes = document.querySelectorAll("button");
 
-botoes.forEach(function (botao) {
+botoes.forEach(botao => {
 
     let curtiu = false;
     botao.addEventListener("click", botaoClicado);
